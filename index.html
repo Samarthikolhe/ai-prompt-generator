@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AI Prompt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1> AI Prompt Generator </h1>
+        <p>Select a category and generate creative prompts!</p>
+
+        <select id="category">
+            <option value="instagram">Instagram Caption</option>
+            <option value="linkedin">LinkedIn Post</option>
+            <option value="coding">Coding Idea</option>
+            <option value="resume">Resume Summary</option>
+        </select>
+
+        <button onclick="generatePrompt()">Generate Prompt</button>
+
+        <div class="output" id="outputBox">
+            Your AI prompt will appear here...
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
